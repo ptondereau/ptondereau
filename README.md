@@ -6,6 +6,8 @@ Currently working on:
 
 Creative software engineer, I mainly work with PHP, JavaScript since 2010 and recently Rust <3. 
 
+<a rel="me" href="https://phpc.social/@ptondereau">Mastodon</a>
+
 ## Languages and Technologies
 <div>
   <a href="https://www.rust-lang.org/">
